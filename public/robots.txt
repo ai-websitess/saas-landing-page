@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saas-landing-page-godly-site-09c896.vercel.app/sitemap.xml
